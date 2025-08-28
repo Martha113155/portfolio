@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartheek Martha - Full Stack Python</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        /* Custom Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideIn {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .animate-slideIn {
+            animation: slideIn 0.8s ease-out forwards;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        .navbar {
+            transition: background-color 0.3s ease;
+        }
+        .navbar.scrolled {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+    <!-- Navigation -->
+    <nav class="navbar fixed top-0 w-full py-4 px-6 flex justify-between items-center z-10">
+        <div class="text-2xl font-bold">Kartheek Martha</div>
+        <div class="space-x-6">
+            <a href="#home" class="hover:text-blue-400">Home</a>
+            <a href="#about" class="hover:text-blue-400">About</a>
+            <a href="#skills" class="hover:text-blue-400">Skills</a>
+            <a href="#certifications" class="hover:text-blue-400">Certifications</a>
+            <a href="#internships" class="hover:text-blue-400">Internships</a>
+            <a href="#projects" class="hover:text-blue-400">Projects</a>
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-blue-600 to-purple-600">
+        <div class="text-center animate-fadeIn">
+            <h1 class="text-5xl font-bold mb-4">Hi, I'm Kartheek Martha</h1>
+            <p class="text-2xl mb-6">Full Stack | Python Enthusiast</p>
+            <a href="#contact" class="bg-blue-500 hover:bg-blue-600 text-white py-2 px-6 rounded-full hover-scale">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-gray-800">
+        <div class="max-w-4xl mx-auto animate-fadeIn">
+            <h2 class="text-4xl font-bold mb-6 text-center">About Me</h2>
+            <p class="text-lg">
+                I'm Kartheek Martha,  Motivated Software Developer with a B.Tech in Computer Science and Engineering (Cyber Security)
+                 and pro ciency in Python, Django, and web development (HTML, CSS, JavaScript). Eager to contribute to innovative 
+                 software solutions and cyber security projects while advancing skills in full-stack development and cloud technologies.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-center animate-fadeIn">Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn">Python</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.1s;">JavaScript</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.2s;">React</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.3s;">Node.js</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.4s;">Django</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.5s;">Flask</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.6s;">SQL</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.7s;">AWS</div>
+                <div class="bg-gray-700 p-4 rounded-lg text-center hover-scale animate-slideIn" style="animation-delay: 0.7s;">HTML & CSS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 px-6 bg-gray-800">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-center animate-fadeIn">Certifications</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn">
+                    <h3 class="text-2xl font-bold mb-2">Python Full stack</h3>
+                    <p>Certified by Digital Lync by Edify Technologies for completing a Python FullStack course from August 2024 to December 2024.</p>
+                    <a href="https://pdf.ac/bEvYKebv" target="_blank" class="text-blue-400 hover:text-blue-600 mt-4 inline-block">View Certificate</a>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold mb-2">AWS & DevOps</h3>
+                    <p>Certified by Digital Edify Technologies Pvt. Ltd. for completing an AWS & DevOps course from December 2024 to March 2025, with a certificate issued on June 6, 2025.</p>
+                    <a href="https://pdf.ac/Six2fWNL" target="_blank" class="text-blue-400 hover:text-blue-600 mt-4 inline-block">View Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-center animate-fadeIn">Internships</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn">
+                    <h3 class="text-2xl font-bold mb-2">Web Developer</h3>
+                    <p>Zidio Developer, Aug 2025 - Present</p>
+                    <p>Working on Mern full stack given one project Excel data analytics working on the assessment.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold mb-2">Full stack python & AWS | DevOps</h3>
+                    <p>Digital LYNC, August 2024 - April 2025</p>
+                    <p>Learned from the Basic of the coding and having some of knowledge on it about python full stack and AWS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-gray-800">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6 text-center animate-fadeIn">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn">
+                    <h3 class="text-2xl font-bold mb-2">Food Track</h3>
+                    <p>Built a food track application it is simple project by it make me some of boost to getting more application.</p>
+                    <a href="https://food-tracker-1-tr5e.onrender.com" target="_blank" class="text-blue-400 hover:text-blue-600 mt-4 inline-block">Visit Website</a>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg hover-scale animate-slideIn" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold mb-2">Weather App</h3>
+                    <p>Developed a weather application simple project and also it in vercel formate deployment.</p>
+                    <a href="https://weather-app-six-khaki-66.vercel.app/" target="_blank" class="text-blue-400 hover:text-blue-600 mt-4 inline-block">Visit Website</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-4xl mx-auto text-center animate-fadeIn">
+            <h2 class="text-4xl font-bold mb-6">Get in Touch</h2>
+            <p class="text-lg mb-6">Interested in working together? Feel free to reach out!</p>
+            <a href="mailto:kartheek@example.com" class="bg-blue-500 hover:bg-blue-600 text-white py-2 px-6 rounded-full hover-scale">marthakarthik6@gmail.com</a>
+            <a href="contact-details" class="bg-blue-500 hover:bg-blue-600 text-white py-2 px-6 rounded-full hover-scale">+91 9948522308</a>
+            <a href="https://www.linkedin.com/in/martha-kartheek/" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-white py-2 px-6 rounded-full hover-scale">LinkedIn</a>
+            <a href="https://github.com/Martha113155" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-white py-2 px-6 rounded-full hover-scale">GitHub</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 bg-gray-800 text-center">
+        <p>&copy; 2025 Kartheek Martha. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
